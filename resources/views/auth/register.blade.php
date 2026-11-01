@@ -2,6 +2,8 @@
 
 @section('title', 'Registrasi')
 
+@section('body_class', 'auth-page')
+
 @section('content')
 
 <div class="card">
