@@ -2,6 +2,8 @@
 
 @section('title', 'Survei Penilaian E-Wallet')
 
+@section('body_class', 'rating-page')
+
 @section('content')
 <div class="card">
     <p><a href="{{ route('public.home') }}">← Beranda</a></p>
