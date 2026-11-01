@@ -1,5 +1,7 @@
 @extends('layouts.app')
 
+@section('body_class', 'admin-page')
+
 @section('content')
 
 <div class="card">
