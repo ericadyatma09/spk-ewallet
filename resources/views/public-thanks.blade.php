@@ -2,6 +2,8 @@
 
 @section('title', 'Terima Kasih')
 
+@section('body_class', 'thanks-page')
+
 @section('content')
 <div class="card">
     <h1>Terima kasih atas partisipasi Anda</h1>
