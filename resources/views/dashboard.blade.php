@@ -1,5 +1,7 @@
 @extends('layouts.app')
 
+@section('body_class', 'dashboard-page')
+
 @section('content')
 
 <div class="card">
