@@ -2,6 +2,8 @@
 
 @section('title', 'Impor Data Responden')
 
+@section('body_class', 'admin-page')
+
 @section('content')
 <div class="card">
     <p><a href="{{ route('admin.calculations.index') }}">← Kembali ke perhitungan</a></p>

@@ -2,6 +2,8 @@
 
 @section('title', 'Pratinjau Impor')
 
+@section('body_class', 'admin-page')
+
 @section('content')
 <div class="card">
     <h1>Pratinjau impor</h1>

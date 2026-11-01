@@ -2,6 +2,8 @@
 
 @section('title', 'Perhitungan SPK')
 
+@section('body_class', 'admin-page')
+
 @section('content')
 <div class="card">
     <h1>Perhitungan SPK E-Wallet</h1>
