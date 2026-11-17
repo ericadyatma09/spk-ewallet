@@ -3,30 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#fff8f2">
+    <meta name="theme-color" content="#F9FAFB">
     <title>@yield('title', 'SPK E-Wallet')</title>
     @stack('styles')
     <style>
         :root {
-            --app-ink: #2b1733;
-            --app-muted: #756b7a;
-            --app-plum: #481653;
-            --app-pink: #d92ca6;
-            --app-line: rgba(58, 31, 65, .12);
+            --app-ink: #0F172A;
+            --app-muted: #475569;
+            --app-plum: #0F172A;
+            --app-pink: #0F172A;
+            --app-line: rgba(15, 23, 42, .12);
             --app-paper: #fff;
-            --app-wash: #fbf8fc;
+            --app-wash: #F9FAFB;
             --app-green: #155b3b;
-            --app-shadow: 0 18px 48px rgba(54, 29, 62, .075);
+            --app-shadow: 0 18px 48px rgba(15, 23, 42, .075);
         }
         * { box-sizing: border-box; }
         html { scroll-behavior: smooth; }
         body {
             min-height: 100vh;
             margin: 0;
-            background:
-                radial-gradient(ellipse at 5% 0%, rgba(255, 224, 237, .68), transparent 32rem),
-                radial-gradient(ellipse at 100% 12%, rgba(255, 239, 199, .68), transparent 34rem),
-                #fbf9fc;
+            background: #F9FAFB;
             color: var(--app-ink);
             font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
             line-height: 1.55;
@@ -47,8 +44,8 @@
             padding: 10px 14px 10px 18px;
             border: 1px solid var(--app-line);
             border-radius: 18px;
-            background: rgba(255,255,255,.82);
-            box-shadow: 0 10px 30px rgba(54, 29, 62, .055);
+            background: rgba(255, 255, 255, .82);
+            box-shadow: 0 10px 30px rgba(15, 23, 42, .055);
             backdrop-filter: blur(12px);
         }
         .app-brand {
@@ -68,8 +65,8 @@
             height: 36px;
             place-items: center;
             border-radius: 13px;
-            background: #f7e4f3;
-            color: #a7278d;
+            background: #F9FAFB;
+            color: #0F172A;
             font-size: 17px;
         }
         .app-nav-links, .app-nav-actions { display: flex; align-items: center; gap: 8px; }
@@ -81,20 +78,20 @@
             justify-content: center;
             padding: 0 12px;
             border-radius: 11px;
-            color: #64566a;
+            color: #475569;
             font-size: 12px;
             font-weight: 700;
             text-decoration: none;
             transition: background .18s ease, color .18s ease;
         }
-        .app-nav a.app-nav-link:hover, .app-nav-actions a:hover { background: #f7edf7; color: var(--app-plum); }
+        .app-nav a.app-nav-link:hover, .app-nav-actions a:hover { background: #F9FAFB; color: var(--app-plum); }
         .app-nav-actions { flex: 0 0 auto; }
         .app-nav-actions a.app-nav-primary {
             background: var(--app-pink);
             color: #fff;
-            box-shadow: 0 5px 14px rgba(217,44,166,.17);
+            box-shadow: 0 5px 14px rgba(15, 23, 42, .17);
         }
-        .app-nav-actions a.app-nav-primary:hover { background: #bd218f; color: #fff; }
+        .app-nav-actions a.app-nav-primary:hover { background: #1E293B; color: #fff; }
         .app-nav-user { color: var(--app-muted); font-size: 12px; font-weight: 700; }
         .app-main {
             width: min(100% - 40px, 1120px);
@@ -111,18 +108,18 @@
             margin: 0 auto;
             padding: 18px 2px 26px;
             border-top: 1px solid var(--app-line);
-            color: #867b89;
+            color: #475569;
             font-size: 11px;
         }
         .app-footer-links { display: flex; flex-wrap: wrap; gap: 16px; }
-        .app-footer a { color: #76677c; text-decoration: none; }
+        .app-footer a { color: #475569; text-decoration: none; }
         .app-footer a:hover { color: var(--app-pink); }
         .card {
             margin: 0 0 18px;
             padding: clamp(22px, 3.2vw, 34px);
             border: 1px solid var(--app-line);
             border-radius: 20px;
-            background: rgba(255,255,255,.94);
+            background: rgba(255, 255, 255, .94);
             box-shadow: var(--app-shadow);
         }
         h1, h2, h3, h4 { color: var(--app-ink); line-height: 1.16; letter-spacing: -.045em; }
@@ -132,27 +129,29 @@
         p { color: var(--app-muted); }
         .card > p:first-child { margin-top: 0; }
         .card > p:last-child { margin-bottom: 0; }
-        label { display: block; margin: 13px 0 6px; color: #4f4155; font-size: 13px; font-weight: 750; }
+        label { display: block; margin: 13px 0 6px; color: #0F172A; font-size: 13px; font-weight: 750; }
         input:not([type=checkbox]):not([type=radio]), select, textarea {
             display: block;
             width: 100%;
             min-height: 46px;
             margin: 0 0 14px;
             padding: 11px 13px;
-            border: 1px solid rgba(65, 43, 70, .17);
+            border: 1px solid rgba(15, 23, 42, .17);
             border-radius: 11px;
             outline: none;
             background: #fff;
             color: var(--app-ink);
-            box-shadow: 0 2px 5px rgba(40, 20, 50, .025);
+            box-shadow: 0 2px 5px rgba(15, 23, 42, .025);
             transition: border-color .18s ease, box-shadow .18s ease;
         }
         textarea { min-height: 100px; resize: vertical; }
-        input[type=file] { padding: 9px; background: #fcf9fd; }
+        input::placeholder, textarea::placeholder { color: #64748B; opacity: 1; }
+        select option { color: #0F172A; }
+        input[type=file] { padding: 9px; background: #F9FAFB; }
         input[type=checkbox], input[type=radio] { width: auto; accent-color: var(--app-pink); }
         input:focus, select:focus, textarea:focus {
-            border-color: #c64aa7;
-            box-shadow: 0 0 0 4px rgba(217,44,166,.1);
+            border-color: #475569;
+            box-shadow: 0 0 0 4px rgba(15, 23, 42, .1);
         }
         button {
             display: inline-flex;
@@ -171,8 +170,8 @@
             cursor: pointer;
             transition: transform .18s ease, background .18s ease, box-shadow .18s ease;
         }
-        button:hover { transform: translateY(-1px); background: #63206f; box-shadow: 0 8px 16px rgba(72,22,83,.15); }
-        button:focus-visible, a:focus-visible { outline: 3px solid rgba(217,44,166,.5); outline-offset: 3px; }
+        button:hover { transform: translateY(-1px); background: #1E293B; box-shadow: 0 8px 16px rgba(15, 23, 42, .15); }
+        button:focus-visible, a:focus-visible { outline: 3px solid rgba(15, 23, 42, .5); outline-offset: 3px; }
         form { margin: 0; }
         .error {
             padding: 14px 16px;
@@ -197,19 +196,19 @@
             border: 1px solid var(--app-line);
             border-radius: 13px;
             background: #fff;
-            color: #473b4c;
+            color: #334155;
             font-size: 13px;
         }
         .rating-table th, .rating-table td, table:not(.rating-table) th, table:not(.rating-table) td {
             padding: 12px 13px;
-            border-right: 1px solid rgba(58,31,65,.08);
-            border-bottom: 1px solid rgba(58,31,65,.08);
+            border-right: 1px solid rgba(15, 23, 42, .08);
+            border-bottom: 1px solid rgba(15, 23, 42, .08);
             text-align: left;
             vertical-align: middle;
         }
         .rating-table thead th, table:not(.rating-table) thead th {
-            background: #f5edf7;
-            color: #50315a;
+            background: #F1F5F9;
+            color: #0F172A;
             font-size: 11px;
             font-weight: 850;
             letter-spacing: .04em;
@@ -218,15 +217,15 @@
         table:not(.rating-table) tbody tr:last-child th, table:not(.rating-table) tbody tr:last-child td { border-bottom: 0; }
         .rating-table th:last-child, .rating-table td:last-child,
         table:not(.rating-table) th:last-child, table:not(.rating-table) td:last-child { border-right: 0; }
-        .rating-table tbody tr:nth-child(even), table:not(.rating-table) tbody tr:nth-child(even) { background: #fdfbfe; }
-        .rating-table tbody tr:hover, table:not(.rating-table) tbody tr:hover { background: #fbf3fb; }
+        .rating-table tbody tr:nth-child(even), table:not(.rating-table) tbody tr:nth-child(even) { background: #F9FAFB; }
+        .rating-table tbody tr:hover, table:not(.rating-table) tbody tr:hover { background: #F1F5F9; }
         .rating-table select { min-width: 82px; min-height: 38px; margin: 0; padding: 7px; font-size: 12px; }
         fieldset {
             border: 1px solid var(--app-line) !important;
             border-radius: 13px;
-            background: #fdfafe;
+            background: #F9FAFB;
         }
-        legend { padding: 0 6px; color: #4f4155; font-size: 13px; font-weight: 750; }
+        legend { padding: 0 6px; color: #0F172A; font-size: 13px; font-weight: 750; }
         hr { height: 1px; margin: 24px 0; border: 0; background: var(--app-line); }
         .auth-page .app-main { width: min(100% - 32px, 560px); padding-top: 26px; }
         .auth-page .app-main .card { padding: clamp(26px, 6vw, 42px); }
@@ -234,9 +233,9 @@
         .auth-page .app-main .card > p { text-align: center; }
         .auth-page .app-main .card > p:last-child { margin-top: 18px; }
         .rating-page .app-main { width: min(100% - 32px, 1120px); }
-        .rating-page .app-main .card:first-child { background: linear-gradient(120deg, #fff 0%, #fff8fc 62%, #fff8e8 100%); }
+        .rating-page .app-main .card:first-child { background: linear-gradient(120deg, #fff 0%, #F9FAFB 100%); }
         .dashboard-page .app-main { width: min(100% - 32px, 900px); padding-top: 14px; }
-        .dashboard-page .app-main .card:first-child { background: linear-gradient(120deg, #fff 0%, #fff8fc 64%, #fff8e7 100%); }
+        .dashboard-page .app-main .card:first-child { background: linear-gradient(120deg, #fff 0%, #F9FAFB 100%); }
         .dashboard-page .app-main .card:first-child > p strong { color: var(--app-plum); }
         .results-page .app-main { width: min(100% - 32px, 920px); padding-top: 14px; }
         .results-page .rating-table tbody tr:first-child td { color: var(--app-plum); font-weight: 850; }
